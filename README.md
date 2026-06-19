@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi there 👋, I'm Aryan
 
-<!--
-**AryanKadam0007/Aryankadam0007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🎓 Computer Science Student
+- 💻 Competitive Programmer
+- 🌐 Web Developer
+- 📚 Passionate about Data Structures & Algorithms
+- 🚀 Building projects and exploring startup ideas
+- 🌱 Currently learning Full Stack Development
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+- C++
+- JavaScript
+- Python
+- HTML
+- CSS
+
+### Web Development
+- React.js
+- Node.js
+- Express.js
+- REST APIs
+
+### Databases
+- PostgreSQL
+- MySQL
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+
+## 📈 Competitive Programming
+- Solving DSA problems regularly
+- Interested in Algorithm Design and Problem Solving
+- Practicing on coding platforms and contests
+
+## 🎯 Current Focus
+- Full Stack Web Development
+- Open Source Contributions
+- Building Startup Products
+- System Design Fundamentals
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/aryan-kadam-283571381/
+
+---
+
+⭐ "Code. Learn. Build. Repeat."
