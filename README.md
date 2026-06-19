@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Aryan
+# Hi 👋, I'm Aryan
 
 ## 🚀 About Me
 - 🎓 Computer Science Student
@@ -10,28 +10,10 @@
 
 ## 🛠️ Tech Stack
 
-### Languages
-- C++
-- JavaScript
-- Python
-- HTML
-- CSS
-
-### Web Development
-- React.js
-- Node.js
-- Express.js
-- REST APIs
-
-### Databases
-- PostgreSQL
-- MySQL
-
-### Tools
-- Git
-- GitHub
-- VS Code
-- Postman
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,c,cpp,react,nodejs,expressjs,postman,mongodb,tailwind,vite,gitlab,docker,github,vscode,mysql,typescript,bootstrap" />
+   <img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="80" />
+</p>
 
 ## 📈 Competitive Programming
 - Solving DSA problems regularly
